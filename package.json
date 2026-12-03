@@ -53,5 +53,10 @@
     "@types/node": "^22.10.0",
     "typescript": "^5.7.0",
     "typebox": "^1.0.0"
+  },
+  "overrides": {
+    "undici": "^8.12.2",
+    "cross-spawn": "^7.1.2",
+    "minimatch": "^11.0.10"
   }
 }
